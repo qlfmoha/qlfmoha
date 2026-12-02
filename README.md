@@ -1,45 +1,40 @@
-# Hi 👋, I'm Mohammed
-
-<h1 align="center">Hi 👋, I'm Mohammed</h1>
-
-<h3 align="center">A passionate Software Developer from Algeria 🇩🇿</h3>
+<!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Software+Developer;Web+Developer;Discord+Bot+Developer;Creator+of+Elbader;Always+Learning+and+Building)](https://github.com/qlfmoha)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071B16,40:065F46,100:10B981&height=220&section=header&text=MOHAMMED&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20ALGERIA&descSize=17&descAlignY=58&animation=fadeIn" />
+
+<a href="https://github.com/qlfmoha">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=10B981&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Software+Developer+from+Algeria+%F0%9F%87%A9%F0%9F%87%BF;Building+web+experiences+and+Discord+bots;Creator+of+Elbader+%E2%80%94+%D8%A7%D9%84%D8%A8%D8%AF%D8%B1;Turning+ideas+into+reality;Always+learning.+Always+building." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=qlfmoha&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/qlfmoha?label=FOLLOWERS&style=for-the-badge&color=064E3B&labelColor=071B16" />
 
 </div>
 
-<img align="right" alt="Coding" width="380" src="https://media3.giphy.com/media/26tn33aiTi1jkl6H6/200.gif">
-
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=qlfmoha&label=Profile%20Views&color=10B981&style=for-the-badge" alt="Profile Views"/>
-</p>
-
-- 🔭 I'm currently working on [**Elbader**](https://elbadrbot.com)
-- 🌱 I'm currently learning **C Programming, Algorithms and Software Engineering**
-- 👨‍💻 My main project is [**Elbader — البدر**](https://elbadrbot.com)
-- 💻 Interested in **Web Development, Backend Development and Discord Bots**
-- 🤖 Exploring **Artificial Intelligence and Automation**
-- 🌍 Based in **Algeria**
-- ⚡ My philosophy: **Learn, Build, Improve.**
-
-<br clear="right"/>
-
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
+<!-- =============== ABOUT ME =============== -->
 
-I'm a developer passionate about programming, technology, and building digital experiences.
+<h2 align="center">◈ ABOUT ME</h2>
 
-I enjoy creating web applications, developing Discord bots, exploring new technologies, and turning ideas into real-world projects.
+<img align="right" width="350" src="https://media3.giphy.com/media/26tn33aiTi1jkl6H6/200.gif" alt="Developer coding animation"/>
 
 ```javascript
-const mohammed = {
-    name: "Mohammed",
+const Mohammed = {
     username: "qlfmoha",
-    country: "Algeria 🇩🇿",
-    role: "Software Developer",
+    location: "Algeria 🇩🇿",
+    occupation: "Software Developer",
+
+    currentlyBuilding: "Elbader",
+    learning: [
+        "C Programming",
+        "Algorithms",
+        "Software Engineering"
+    ],
 
     interests: [
         "Web Development",
@@ -49,114 +44,164 @@ const mohammed = {
         "Automation"
     ],
 
-    currentProject: "Elbader",
-    learning: ["C", "Algorithms", "Software Engineering"],
-
-    motto: "Never stop learning."
+    philosophy: "Learn. Build. Improve."
 };
 ```
 
----
+- Building projects that solve real problems.
+- Exploring modern web technologies and backend systems.
+- Developing Discord bots and useful automation tools.
+- Learning something new every day.
 
-<h2 align="center">🚀 My Main Project</h2>
+<br clear="right"/>
+
+<!-- =============== ANIMATED DIVIDER =============== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:071B16,50:065F46,100:10B981&height=3&section=header"/>
+
+<!-- =============== FEATURED PROJECT =============== -->
+
+<h2 align="center">◈ FEATURED PROJECT</h2>
 
 <div align="center">
 
 <a href="https://elbadrbot.com">
-<img src="https://img.shields.io/badge/ELBADER-البدر-064E3B?style=for-the-badge&labelColor=071B16" alt="Elbader"/>
+<img src="https://img.shields.io/badge/🌙_ELBADER-البدر-064E3B?style=for-the-badge&labelColor=071B16" />
 </a>
 
-<h3>🌙 Elbader — Islamic Discord Platform</h3>
+<h3>Elbader — Islamic Discord Platform</h3>
 
-An Islamic Discord bot and web dashboard designed to bring Quran recitation, Azkar, Islamic reminders, and educational content to Discord communities.
+<img width="85%" src="https://img.shields.io/badge/QURAN-RECITATION-065F46?style=flat-square"/>
+<img src="https://img.shields.io/badge/ISLAMIC-REMINDERS-065F46?style=flat-square"/>
+<img src="https://img.shields.io/badge/DISCORD-BOT-065F46?style=flat-square"/>
+<img src="https://img.shields.io/badge/WEB-DASHBOARD-065F46?style=flat-square"/>
 
-<a href="https://elbadrbot.com">Website</a> •
-<a href="https://elbadrbot.com/dashboard">Dashboard</a> •
-<a href="https://discord.gg/yNgyPBGnQg">Discord Community</a>
+A platform dedicated to bringing the beauty of the Quran, Azkar, Islamic reminders, and educational content into Discord communities.
+
+<br/><br/>
+
+<a href="https://elbadrbot.com">
+<img src="https://img.shields.io/badge/EXPLORE%20WEBSITE-10B981?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://elbadrbot.com/dashboard">
+<img src="https://img.shields.io/badge/OPEN%20DASHBOARD-064E3B?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://discord.gg/yNgyPBGnQg">
+<img src="https://img.shields.io/badge/JOIN%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-<h2 align="center">🛠️ Languages and Tools</h2>
+<!-- =============== TECH STACK =============== -->
+
+<h2 align="center">◈ TECHNOLOGIES & TOOLS</h2>
 
 <h3 align="center">Programming Languages</h3>
 
-<p align="center">
-<a href="https://www.cprogramming.com/">
-<img src="https://skillicons.dev/icons?i=c" height="50" alt="C"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://skillicons.dev/icons?i=javascript" height="50" alt="JavaScript"/>
-</a>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,js" />
+</div>
 
 <h3 align="center">Web Development</h3>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,nextjs,nodejs" alt="Web Development"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,nextjs,nodejs" />
+</div>
 
-<h3 align="center">Tools and Platforms</h3>
+<h3 align="center">Tools & Platforms</h3>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,linux,discord" alt="Development Tools"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,linux,discord" />
+</div>
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<!-- =============== GITHUB STATS =============== -->
+
+<h2 align="center">◈ GITHUB ANALYTICS</h2>
 
 <div align="center">
 
 <a href="https://github.com/qlfmoha">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=qlfmoha&show_icons=true&theme=transparent&hide_border=true&title_color=10B981&icon_color=10B981&text_color=9CA3AF&rank_icon=github" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=qlfmoha&show_icons=true&count_private=true&hide_border=true&bg_color=071B16&title_color=10B981&icon_color=10B981&text_color=FFFFFF&rank_icon=github&include_all_commits=true" />
 </a>
 
 <a href="https://github.com/qlfmoha">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qlfmoha&layout=compact&theme=transparent&hide_border=true&title_color=10B981&text_color=9CA3AF" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qlfmoha&layout=compact&hide_border=true&bg_color=071B16&title_color=10B981&text_color=FFFFFF" />
 </a>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=qlfmoha&theme=transparent&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=qlfmoha&hide_border=true&background=071B16&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
 
 </div>
 
 ---
 
-<h2 align="center">📈 Contribution Activity</h2>
+<!-- =============== CONTRIBUTION GRAPH =============== -->
+
+<h2 align="center">◈ CONTRIBUTION TIMELINE</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=qlfmoha&bg_color=071B16&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=qlfmoha&bg_color=071B16&color=10B981&line=10B981&point=FFFFFF&area=true&area_color=065F46&hide_border=true&custom_title=MOHAMMED'S%20CODING%20ACTIVITY" />
 
 </div>
 
 ---
 
-<h2 align="center">🤝 Connect With Me</h2>
+<!-- =============== TROPHIES =============== -->
 
-<p align="center">
+<h2 align="center">◈ GITHUB TROPHIES</h2>
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=qlfmoha&theme=matrix&no-frame=true&no-bg=true&column=6&margin-w=10" />
+
+</div>
+
+---
+
+<!-- =============== CONNECT =============== -->
+
+<h2 align="center">◈ LET'S CONNECT</h2>
+
+<div align="center">
+
 <a href="https://github.com/qlfmoha">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://elbadrbot.com">
-<img src="https://img.shields.io/badge/Website-Elbader-064E3B?style=for-the-badge&logo=googlechrome" alt="Website"/>
+<img src="https://img.shields.io/badge/ELBADER-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://discord.gg/yNgyPBGnQg">
-<img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord" alt="Discord"/>
+<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
+
+<a href="https://github.com/qlfmoha">
+<img src="https://img.shields.io/badge/Follow%20My%20Journey-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
+<!-- =============== FOOTER =============== -->
+
 <div align="center">
 
-<h3>💚 Building Today. Improving Tomorrow.</h3>
+<h3>💚 BUILDING TODAY. IMPROVING TOMORROW.</h3>
 
-**Thanks for visiting my GitHub profile!**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+coding.+Keep+creating.;Never+stop+learning." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:071B16&height=120&section=footer" width="100%" alt="Animated Footer"/>
+<br/>
+
+**Made with passion from Algeria 🇩🇿**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:065F46,100:071B16&height=150&section=footer&animation=fadeIn"/>
 
 </div>
